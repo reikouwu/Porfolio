@@ -1,8 +1,8 @@
 export default function Navbar({ page, setPage }) {
   return (
-    <header className="nav">
+    <header className="nav glass-nav fade-down">
       <div className="nav-inner">
-        <div className="nav-left">
+        <div className="nav-left hover-glow">
           <div className="nav-logo-dot" />
           <span className="nav-name">NICOLE</span>
         </div>
@@ -11,7 +11,7 @@ export default function Navbar({ page, setPage }) {
           {["home", "projects", "about", "contact"].map((p) => (
             <button
               key={p}
-              className={`nav-link ${page === p ? "active" : ""}`}
+              className={`nav-link neon-link ${page === p ? "active" : ""}`}
               onClick={() => setPage(p)}
             >
               {p.charAt(0).toUpperCase() + p.slice(1)}

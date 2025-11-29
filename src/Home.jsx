@@ -1,23 +1,20 @@
 export default function Home() {
   return (
-    <div className="home">
-      <div className="pill">PORTFOLIO • 2025</div>
+    <div className="home fade-in">
+      <div className="pill neon-pill">PORTFOLIO • 2025</div>
 
-      <h1 className="hero-title">
-        Developer • Project Lead • Unity Engineer
+      <h1 className="hero-title neon-hero">
+        Creative Developer & Project Lead
       </h1>
 
-      <p className="hero-subtitle text-muted">
-        I’m Nicole — a developer with experience in Unity, React, full-stack
-        applications, and project coordination. I specialize in building
-        interactive systems, organizing development workflows, and creating
-        smooth, high-performance user experiences across games and web
-        platforms.
+      <p className="hero-subtitle text-muted neon-sub">
+        I build interactive digital experiences using React, Unity, C#, 
+        and modern full-stack tools. Focused on clean UI, smooth UX, 
+        and scalable project leadership.
       </p>
 
       <div className="hero-buttons">
-        <button className="btn-primary">View Projects</button>
-        <button className="btn-ghost">Download Resume</button>
+        <button className="btn-primary neon-btn">View Projects</button>
       </div>
     </div>
   );
