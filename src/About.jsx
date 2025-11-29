@@ -8,10 +8,9 @@ export default function About() {
       </p>
 
       <p className="about-intro text-muted">
-        I build immersive worlds, interactive systems, and intelligent
-        applications. My work blends Unity engineering, full-stack software,
-        and project leadership to deliver high-impact digital experiences
-        across gaming, AI, and modern web technologies.
+         I work on Unity projects, full-stack applications, and project
+        management tasks. I build features, improve performance, and help
+        teams stay organized and on schedule.
       </p>
 
       <div className="about-divider"></div>
@@ -37,24 +36,25 @@ export default function About() {
         <div className="about-card glass hover-lift">
           <h3 className="about-card-title">Unity & VR Development</h3>
           <p className="about-card-text text-muted">
-            World building, C# gameplay systems, avatar mechanics, scene
-            optimization, and performance tuning for VR titles.
+            World building, C# gameplay systems, scene optimization,
+            VR performance tuning, and interactive environments.
           </p>
         </div>
 
         <div className="about-card glass hover-lift">
           <h3 className="about-card-title">Full-Stack Software</h3>
           <p className="about-card-text text-muted">
-            React interfaces, Node.js APIs, AI integrations, database design,
-            and scalable application architecture.
+                        React, Node.js, REST APIs, UI components, database work,
+            and clean scalable code.
+
           </p>
         </div>
 
         <div className="about-card glass hover-lift">
           <h3 className="about-card-title">Project Leadership</h3>
           <p className="about-card-text text-muted">
-            Leading teams, sprint planning, Agile workflows, roadmap creation,
-            delegation, and pipeline optimization.
+             Sprint planning, assigning tasks, tracking progress,
+            supporting teams, and improving workflows.
           </p>
         </div>
       </div>

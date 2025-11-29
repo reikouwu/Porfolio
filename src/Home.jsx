@@ -1,7 +1,7 @@
 export default function Home() {
   return (
     <div className="home fade-in">
-      <div className="pill neon-pill">PORTFOLIO • 2025</div>
+      <div className="pill neon-pill">PORTFOLIO • 2026</div>
 
       <h1 className="hero-title neon-hero">
         Creative Developer & Project Lead

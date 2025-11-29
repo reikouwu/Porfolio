@@ -11,30 +11,31 @@ const unityImages = [
 
 const codingProjects = [
   {
-    title: "Inkling AI • Intelligent Creative Assistant",
+    title: "Inkling AI • Creative Assistant",
     description:
-      "A full-stack AI platform using React and Node.js with integrated AI endpoints. Built UI components, improved workflows, and engineered creative automation tools.",
+      "Built a full-stack app with AI features using React and Node.js.",
     tags: ["React", "Node.js", "Full-Stack", "AI"],
   },
 ];
 
+
 const pmProjects = [
   {
-    title: "MK • Technical Project Lead",
+    title: "MK• Technical Project Lead",
     description:
-      "Led sprints, created timelines, optimized pipelines, and coordinated Unity + VR development cycles.",
+      "Managed tasks, organized sprints, and supported Unity + VR development.",
     tags: ["Agile", "Scrum", "Leadership"],
   },
   {
     title: "ChitChat Team Project • PM Oversight",
     description:
-      "Assigned roles, organized tasks, supported integration, and reviewed deliverables for a stable final release.",
+      "Assigned roles, tracked progress, and reviewed team deliverables.",
     tags: ["Team Coordination", "Task Management"],
   },
   {
     title: "Alathra Development • Project Coordination",
     description:
-      "Balanced developer workload, created milestones, and aligned production goals with long-term project direction.",
+      "Planned milestones, balanced workload, and kept the team on track.",
     tags: ["Roadmapping", "Leadership"],
   },
 ];
@@ -45,11 +46,8 @@ export default function Projects() {
   return (
     <div className="projects fade-in">
       <h2 className="section-title neon-title">Projects</h2>
-      <p className="section-subtitle text-muted">
-        Interactive, modern, and creatively engineered work.
-      </p>
 
-      <div className="project-divider"></div>
+      <div className=""></div>
       <h3 className="section-title section-spacer neon-title-sm">Unity Gallery</h3>
 
       <div className="unity-grid unity-large">
